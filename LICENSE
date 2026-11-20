@@ -1,0 +1,15 @@
+# Licences
+
+This repository contains hardware design files and firmware. The two parts have separate licences.
+
+## Hardware — CERN-OHL-S-2.0
+
+The hardware is distributed under CERN-OHL-S-2.0 (CERN Open Hardware Licence, strongly reciprocal). You may use, modify, manufacture, and distribute the hardware and any derivative works. If you distribute modified versions or products based on it, you must make the complete corresponding source available under the same CERN-OHL-S licence.
+
+The complete licence text is available from [CERN](https://cern-ohl.web.cern.ch/) and the [Open Source Initiative](https://opensource.org/license/CERN-OHL-S-2.0). SPDX identifier: `CERN-OHL-S-2.0`.
+
+## Software — GNU General Public License version 3.0
+
+The firmware in `pump_firmware/` is distributed under the GNU General Public License, version 3.0 only (`GPL-3.0-only`).
+
+The complete licence text is available from the [GNU project](https://www.gnu.org/licenses/gpl-3.0.txt). SPDX identifier: `GPL-3.0-only`.
